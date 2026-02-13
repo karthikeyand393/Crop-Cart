@@ -1,0 +1,337 @@
+You are a full-stack coding agent.
+
+Build a **simplified MERN stack web application** called:
+
+# 🌾 CropCart — Smart Agriculture & Farm Marketplace Platform
+
+This version must be beginner-friendly, easy to run locally, and rely on **publicly available APIs** instead of custom AI/ML models.
+
+Use:
+
+• MongoDB
+• Express.js
+• React.js (JSX only)
+• Node.js
+• REST APIs
+• Basic CSS / Tailwind
+
+Avoid complex security implementations for now.
+
+---
+
+# 1️⃣ AUTHENTICATION (SIMPLE)
+
+Implement only:
+
+• Register
+• Login
+• Logout
+
+Store passwords as plain text (for learning demo only).
+No JWT / OAuth / encryption required.
+
+---
+
+# 2️⃣ USER ROLES
+
+Just store role field:
+
+• Farmer
+• Consumer
+• Admin
+
+No role guards needed yet.
+
+---
+
+# 3️⃣ MODULES (SIMPLIFIED)
+
+---
+
+## 🌱 Farmer Module
+
+Features:
+
+• Register / login
+• Add farm details
+• Add products
+• View orders
+
+Schema:
+
+```
+Farmer {
+  name
+  email
+  password
+  farmLocation
+  cropsGrown
+}
+```
+
+---
+
+## 🛒 Consumer Module
+
+Features:
+
+• Browse products
+• Add to cart
+• Place orders
+• View order history
+
+---
+
+## 🛍 Marketplace Module
+
+Core e-commerce system.
+
+Features:
+
+• Product listing
+• Categories
+• Price display
+• Quantity selection
+• Checkout
+
+Schema:
+
+```
+Product {
+  name
+  category
+  price
+  quantity
+  image
+  farmerName
+}
+```
+
+---
+
+# 4️⃣ AI ADVISORY — USING PUBLIC APIs
+
+Do NOT build ML models.
+
+Use free APIs instead.
+
+---
+
+## 🌦 Weather Advisory
+
+Use:
+
+• OpenWeatherMap API
+OR
+• WeatherAPI.com
+
+Features:
+
+• Current weather
+• Temperature
+• Humidity
+• Rain forecast
+
+Endpoint:
+
+```
+GET /api/weather/:city
+```
+
+---
+
+## 🌱 Crop Advisory (Static + API Hybrid)
+
+Use:
+
+• Static JSON dataset
+OR
+• Government agriculture APIs (if available)
+
+Show:
+
+• Recommended crops by season
+• Soil suggestions
+• Fertilizer tips
+
+---
+
+## 🦠 Plant Disease Detection (Public Demo APIs)
+
+Use mock/public APIs like:
+
+• Plant.id API
+• RapidAPI plant disease APIs
+• Or simulated response
+
+Features:
+
+• Upload plant image
+• Show disease name
+• Confidence %
+• Treatment tips
+
+---
+
+# 5️⃣ VOICE MODULE (BROWSER-BASED)
+
+Use Web Speech API.
+
+Features:
+
+• Voice commands
+• Convert speech → text
+• Trigger modules
+
+Commands:
+
+• “Show weather”
+• “Detect disease”
+• “Open marketplace”
+
+No backend AI required.
+
+---
+
+# 6️⃣ ADMIN MODULE (BASIC)
+
+Features:
+
+• View users
+• View products
+• Delete listings
+• Monitor orders
+
+No verification workflow needed.
+
+---
+
+# 7️⃣ FRONTEND — REACT JSX
+
+Create pages:
+
+---
+
+## Public
+
+• Home
+• About
+• Marketplace
+• Advisory
+
+---
+
+## Farmer
+
+• Dashboard
+• Add Product
+• My Products
+• Orders
+
+---
+
+## Consumer
+
+• Products
+• Cart
+• Checkout
+• My Orders
+
+---
+
+## Admin
+
+• Dashboard
+• Users
+• Orders
+• Products
+
+---
+
+# 8️⃣ UI REQUIREMENTS
+
+Design simple + clean:
+
+• Navbar
+• Product cards
+• Weather widget
+• Image upload box
+• Voice mic button
+
+---
+
+# 9️⃣ BACKEND STRUCTURE
+
+```
+server/
+ ├── models/
+ ├── routes/
+ ├── controllers/
+ ├── uploads/
+ └── server.js
+```
+
+---
+
+# 🔟 API ROUTES
+
+Auth:
+
+• POST /register
+• POST /login
+
+Products:
+
+• POST /addProduct
+• GET /products
+
+Orders:
+
+• POST /placeOrder
+• GET /orders
+
+Weather:
+
+• GET /weather/:city
+
+Disease:
+
+• POST /detectDisease
+
+---
+
+# 11️⃣ DATABASE — MongoDB
+
+Collections:
+
+• Users
+• Products
+• Orders
+
+Keep schema minimal.
+
+---
+
+# 12️⃣ EXTERNAL APIs TO USE
+
+Examples:
+
+• OpenWeatherMap → Weather
+• Plant.id / RapidAPI → Disease detection
+• Google Translate API → Multilingual (optional)
+
+---
+
+# 🎯 OUTPUT EXPECTATION
+
+Generate:
+
+• Full MERN codebase
+• React JSX components
+• Express APIs
+• Mongo schemas
+• API integrations
+• Image upload feature
+• Voice search feature
+
+The system must run locally with simple setup.
