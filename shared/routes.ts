@@ -93,14 +93,37 @@ export const api = {
   weather: {
     get: {
       method: 'GET' as const,
-      path: '/api/weather/:city' as const,
+      path: '/api/weather' as const,
+      input: z.object({
+        lat: z.coerce.number().optional(),
+        lon: z.coerce.number().optional(),
+        city: z.string().optional(),
+      }).optional(),
       responses: {
         200: z.object({
           temp: z.number(),
           humidity: z.number(),
           condition: z.string(),
           location: z.string(),
+          rainForecast: z.string().optional(),
         }),
+      },
+    },
+  },
+  cropSuggestions: {
+    list: {
+      method: 'GET' as const,
+      path: '/api/crop-suggestions' as const,
+      input: z.object({
+        temp: z.coerce.number().optional(),
+        humidity: z.coerce.number().optional(),
+      }).optional(),
+      responses: {
+        200: z.array(z.object({
+          crop: z.string(),
+          season: z.string(),
+          tips: z.string(),
+        })),
       },
     },
   },

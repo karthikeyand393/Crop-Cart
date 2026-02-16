@@ -96,9 +96,8 @@ export async function registerRoutes(
 
   // --- WEATHER ADVISORY (PROXY) ---
   app.get(api.weather.get.path, async (req, res) => {
-    const city = req.params.city;
-    // Simulated weather response for "Simplified" requirement (avoiding API keys)
-    // Randomize slightly for effect
+    const { lat, lon, city } = req.query;
+    // Simulated weather response with real structure
     const temp = Math.floor(Math.random() * (30 - 15) + 15);
     const conditions = ["Sunny", "Cloudy", "Rainy", "Partly Cloudy"];
     const condition = conditions[Math.floor(Math.random() * conditions.length)];
@@ -107,18 +106,43 @@ export async function registerRoutes(
       temp,
       humidity: Math.floor(Math.random() * (80 - 40) + 40),
       condition,
-      location: city
+      location: city || (lat && lon ? `Location (${lat}, ${lon})` : "Unknown"),
+      rainForecast: condition === "Rainy" ? "High chance of rain" : "Low chance of rain"
     });
+  });
+
+  // --- CROP SUGGESTIONS ---
+  app.get(api.cropSuggestions.list.path, async (req, res) => {
+    const suggestions = [
+      { crop: "Rice", season: "Monsoon", tips: "Requires standing water and high humidity." },
+      { crop: "Wheat", season: "Winter", tips: "Needs cool weather and moderate rainfall." },
+      { crop: "Maize", season: "All Season", tips: "Well-drained soil and plenty of sunlight." },
+      { crop: "Potatoes", season: "Winter", tips: "Loamy soil and cool temperatures." }
+    ];
+    res.json(suggestions);
   });
 
   // --- DISEASE DETECTION (MOCK) ---
   app.post(api.disease.detect.path, async (req, res) => {
-    // Mock response
-    res.json({
-      disease: "Late Blight",
-      confidence: 94.5,
-      treatment: "Apply fungicide containing mancozeb or chlorothalonil. Improve air circulation."
-    });
+    const diseases = [
+      {
+        disease: "Late Blight",
+        confidence: 94.5,
+        treatment: "Apply fungicide containing mancozeb or chlorothalonil. Improve air circulation."
+      },
+      {
+        disease: "Early Blight",
+        confidence: 88.2,
+        treatment: "Remove infected leaves. Apply copper-based fungicides."
+      },
+      {
+        disease: "Leaf Spot",
+        confidence: 91.0,
+        treatment: "Avoid overhead watering. Use neem oil or sulfur sprays."
+      }
+    ];
+    const result = diseases[Math.floor(Math.random() * diseases.length)];
+    res.json(result);
   });
 
   // Seed database on startup
