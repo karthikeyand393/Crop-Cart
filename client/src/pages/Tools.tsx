@@ -93,8 +93,8 @@ export default function Tools() {
                     <h4 className="font-bold text-red-800 text-lg">{detectDisease.data.disease}</h4>
                     <div className="flex items-center gap-2 mt-1">
                       <span className="text-sm text-red-600">Confidence:</span>
-                      <Progress value={detectDisease.data.confidence * 100} className="w-24 h-2" />
-                      <span className="text-sm font-medium text-red-700">{Math.round(detectDisease.data.confidence * 100)}%</span>
+                      <Progress value={detectDisease.data.confidence} className="w-24 h-2" />
+                      <span className="text-sm font-medium text-red-700">{Math.round(detectDisease.data.confidence)}%</span>
                     </div>
                   </div>
                 </div>

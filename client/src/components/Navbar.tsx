@@ -10,7 +10,7 @@ export function Navbar() {
   const { user, logout } = useAuth();
   const { items } = useCart();
   const [location] = useLocation();
-  const { data: weather } = useWeather(user?.farmLocation || "San Francisco");
+  const { data: weather } = useWeather();
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60">
