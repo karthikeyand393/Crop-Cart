@@ -97,7 +97,14 @@ export async function registerRoutes(
   // --- WEATHER ADVISORY (PROXY) ---
   app.get(api.weather.get.path, async (req, res) => {
     const { lat, lon, city } = req.query;
-    // Simulated weather response with real structure
+    
+    // In a real app, we'd use a geocoding API to get the city name from lat/lon
+    // For this demo, we'll simulate it.
+    let locationName = city as string || "Local Farm";
+    if (lat && lon && !city) {
+      locationName = `Farm at ${Number(lat).toFixed(2)}, ${Number(lon).toFixed(2)}`;
+    }
+
     const temp = Math.floor(Math.random() * (30 - 15) + 15);
     const conditions = ["Sunny", "Cloudy", "Rainy", "Partly Cloudy"];
     const condition = conditions[Math.floor(Math.random() * conditions.length)];
@@ -106,7 +113,7 @@ export async function registerRoutes(
       temp,
       humidity: Math.floor(Math.random() * (80 - 40) + 40),
       condition,
-      location: city || (lat && lon ? `Location (${lat}, ${lon})` : "Unknown"),
+      location: locationName,
       rainForecast: condition === "Rainy" ? "High chance of rain" : "Low chance of rain"
     });
   });
