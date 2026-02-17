@@ -1,15 +1,15 @@
 import { createContext, ReactNode, useContext, useState } from "react";
 import { useMutation } from "@tanstack/react-query";
-import { api, type InsertUser } from "@shared/routes";
-import { User } from "@shared/schema";
+import { api } from "@shared/routes";
+import { User, InsertUser } from "@shared/schema";
 import { useToast } from "@/hooks/use-toast";
 import { useLocation } from "wouter";
 
 type AuthContextType = {
   user: User | null;
   isLoading: boolean;
-  login: (data: any) => Promise<void>;
-  register: (data: InsertUser) => Promise<void>;
+  login: (data: any) => Promise<User>;
+  register: (data: InsertUser) => Promise<User>;
   logout: () => void;
 };
 

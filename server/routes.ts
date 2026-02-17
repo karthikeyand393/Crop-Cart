@@ -75,7 +75,7 @@ export async function registerRoutes(
       
       const order = await storage.createOrder(
         { consumerId, totalAmount, status: "pending" },
-        items
+        items.map(item => ({ ...item, orderId: 0 })) // orderId will be set in transaction
       );
       
       res.status(201).json(order);

@@ -91,6 +91,7 @@ function FarmerDashboard() {
   const { data: products, isLoading } = useProducts();
   const createProduct = useCreateProduct();
   const [open, setOpen] = useState(false);
+  const [isUploading, setIsUploading] = useState(false);
 
   // Filter products for this farmer (simple client-side filter for demo)
   const myProducts = products?.filter(p => p.farmerId === user?.id) || [];
@@ -102,13 +103,17 @@ function FarmerDashboard() {
       category: "",
       price: 0,
       quantity: 0,
-      image: "https://images.unsplash.com/photo-1595855709915-f761a660a996?w=800&auto=format&fit=crop",
+      image: "",
       description: "",
       farmerId: user?.id,
     },
   });
 
   const onSubmit = async (data: any) => {
+    if (!data.image) {
+      toast({ title: "Error", description: "Please provide an image URL or upload a file", variant: "destructive" });
+      return;
+    }
     await createProduct.mutateAsync({ ...data, farmerId: user!.id });
     setOpen(false);
     form.reset();
