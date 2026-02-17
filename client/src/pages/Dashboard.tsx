@@ -9,11 +9,82 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from 
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { insertProductSchema } from "@shared/schema";
-import { Plus, Package, DollarSign, Sprout, ShoppingBag, TrendingUp } from "lucide-react";
+import { Plus, Package, DollarSign, Sprout, ShoppingBag, TrendingUp, Sun, CloudRain, Thermometer, Droplets } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import { api, buildUrl } from "@shared/routes";
 import { useState } from "react";
 import { motion } from "framer-motion";
+import { useWeather } from "@/hooks/use-weather";
+
+function WeatherWidget() {
+  const { data: weather, isLoading } = useWeather();
+
+  if (isLoading) return <Card className="animate-pulse h-32" />;
+  if (!weather) return null;
+
+  return (
+    <Card className="bg-gradient-to-br from-blue-500 to-blue-600 text-white border-none shadow-lg overflow-hidden relative">
+      <div className="absolute top-0 right-0 p-4 opacity-20">
+        {weather.condition.toLowerCase().includes('rain') ? <CloudRain size={80} /> : <Sun size={80} />}
+      </div>
+      <CardHeader className="pb-2">
+        <CardTitle className="text-lg font-medium flex items-center gap-2">
+          {weather.location}
+        </CardTitle>
+        <CardDescription className="text-blue-100">{weather.condition}</CardDescription>
+      </CardHeader>
+      <CardContent>
+        <div className="flex items-end gap-4">
+          <div className="text-4xl font-bold">{weather.temp}°C</div>
+          <div className="flex gap-3 text-sm text-blue-100 pb-1">
+            <span className="flex items-center gap-1"><Droplets size={14} /> {weather.humidity}%</span>
+            {weather.rainForecast && <span className="flex items-center gap-1"><CloudRain size={14} /> {weather.rainForecast}</span>}
+          </div>
+        </div>
+      </CardContent>
+    </Card>
+  );
+}
+
+function CropSuggestionPanel() {
+  const { data: suggestions, isLoading } = useQuery({
+    queryKey: [api.cropSuggestions.list.path],
+    queryFn: async () => {
+      const res = await fetch(api.cropSuggestions.list.path);
+      if (!res.ok) throw new Error("Failed to fetch suggestions");
+      return api.cropSuggestions.list.responses[200].parse(await res.json());
+    }
+  });
+
+  return (
+    <Card className="border-primary/20 bg-primary/5">
+      <CardHeader className="pb-2">
+        <CardTitle className="text-lg flex items-center gap-2 text-primary">
+          <Sprout className="h-5 w-5" /> Recommended Crops
+        </CardTitle>
+      </CardHeader>
+      <CardContent>
+        {isLoading ? (
+          <div className="space-y-2">
+            {[1, 2].map(i => <div key={i} className="h-12 bg-primary/10 rounded animate-pulse" />)}
+          </div>
+        ) : (
+          <div className="space-y-3">
+            {suggestions?.slice(0, 3).map((s, i) => (
+              <div key={i} className="p-2 bg-white rounded-md border border-primary/10 shadow-sm">
+                <div className="flex justify-between items-center">
+                  <span className="font-bold text-sm text-primary">{s.crop}</span>
+                  <span className="text-[10px] px-1.5 py-0.5 bg-primary/10 text-primary rounded-full">{s.season}</span>
+                </div>
+                <p className="text-[11px] text-muted-foreground mt-1 line-clamp-1">{s.tips}</p>
+              </div>
+            ))}
+          </div>
+        )}
+      </CardContent>
+    </Card>
+  );
+}
 
 function FarmerDashboard() {
   const { user } = useAuth();
@@ -45,98 +116,107 @@ function FarmerDashboard() {
 
   return (
     <div className="space-y-8 animate-fade-in">
-      <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
-        <div>
-          <h1 className="text-3xl font-bold text-foreground">Farm Overview</h1>
-          <p className="text-muted-foreground">Manage your crops and inventory.</p>
-        </div>
-        
-        <Dialog open={open} onOpenChange={setOpen}>
-          <DialogTrigger asChild>
-            <Button className="bg-primary hover:bg-primary/90 shadow-lg shadow-primary/20">
-              <Plus className="mr-2 h-4 w-4" /> Add New Produce
-            </Button>
-          </DialogTrigger>
-          <DialogContent className="max-w-lg">
-            <DialogHeader>
-              <DialogTitle>List New Product</DialogTitle>
-            </DialogHeader>
-            <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4 mt-4">
-              <div className="grid grid-cols-2 gap-4">
-                <div className="space-y-2">
-                  <Label>Product Name</Label>
-                  <Input {...form.register("name")} placeholder="e.g. Organic Tomatoes" />
-                </div>
-                <div className="space-y-2">
-                  <Label>Category</Label>
-                  <Input {...form.register("category")} placeholder="e.g. Vegetables" />
-                </div>
-              </div>
-              <div className="grid grid-cols-2 gap-4">
-                <div className="space-y-2">
-                  <Label>Price ($)</Label>
-                  <Input 
-                    type="number" 
-                    {...form.register("price", { valueAsNumber: true })} 
-                  />
-                </div>
-                <div className="space-y-2">
-                  <Label>Quantity (kg)</Label>
-                  <Input 
-                    type="number" 
-                    {...form.register("quantity", { valueAsNumber: true })} 
-                  />
-                </div>
-              </div>
-              <div className="space-y-2">
-                <Label>Image URL</Label>
-                <Input {...form.register("image")} placeholder="https://..." />
-              </div>
-              <div className="space-y-2">
-                <Label>Description</Label>
-                <Textarea {...form.register("description")} placeholder="Describe your produce..." />
-              </div>
-              <Button type="submit" className="w-full bg-primary" disabled={createProduct.isPending}>
-                {createProduct.isPending ? "Creating..." : "List Product"}
-              </Button>
-            </form>
-          </DialogContent>
-        </Dialog>
-      </div>
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div className="lg:col-span-2 space-y-6">
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+            <div>
+              <h1 className="text-3xl font-bold text-foreground">Farm Overview</h1>
+              <p className="text-muted-foreground">Manage your crops and inventory.</p>
+            </div>
+            
+            <Dialog open={open} onOpenChange={setOpen}>
+              <DialogTrigger asChild>
+                <Button className="bg-primary hover:bg-primary/90 shadow-lg shadow-primary/20">
+                  <Plus className="mr-2 h-4 w-4" /> Add New Produce
+                </Button>
+              </DialogTrigger>
+              <DialogContent className="max-w-lg">
+                <DialogHeader>
+                  <DialogTitle>List New Product</DialogTitle>
+                </DialogHeader>
+                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4 mt-4">
+                  <div className="grid grid-cols-2 gap-4">
+                    <div className="space-y-2">
+                      <Label>Product Name</Label>
+                      <Input {...form.register("name")} placeholder="e.g. Organic Tomatoes" />
+                    </div>
+                    <div className="space-y-2">
+                      <Label>Category</Label>
+                      <Input {...form.register("category")} placeholder="e.g. Vegetables" />
+                    </div>
+                  </div>
+                  <div className="grid grid-cols-2 gap-4">
+                    <div className="space-y-2">
+                      <Label>Price ($)</Label>
+                      <Input 
+                        type="number" 
+                        {...form.register("price", { valueAsNumber: true })} 
+                      />
+                    </div>
+                    <div className="space-y-2">
+                      <Label>Quantity (kg)</Label>
+                      <Input 
+                        type="number" 
+                        {...form.register("quantity", { valueAsNumber: true })} 
+                      />
+                    </div>
+                  </div>
+                  <div className="space-y-2">
+                    <Label>Image URL</Label>
+                    <Input {...form.register("image")} placeholder="https://..." />
+                  </div>
+                  <div className="space-y-2">
+                    <Label>Description</Label>
+                    <Textarea {...form.register("description")} placeholder="Describe your produce..." />
+                  </div>
+                  <Button type="submit" className="w-full bg-primary" disabled={createProduct.isPending}>
+                    {createProduct.isPending ? "Creating..." : "List Product"}
+                  </Button>
+                </form>
+              </DialogContent>
+            </Dialog>
+          </div>
 
-      {/* Stats Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <Card className="bg-gradient-to-br from-green-50 to-white border-green-100">
-          <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium text-muted-foreground">Total Listings</CardTitle>
-            <Package className="h-4 w-4 text-primary" />
-          </CardHeader>
-          <CardContent>
-            <div className="text-2xl font-bold text-foreground">{myProducts.length}</div>
-          </CardContent>
-        </Card>
-        <Card className="bg-gradient-to-br from-amber-50 to-white border-amber-100">
-          <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium text-muted-foreground">Total Stock</CardTitle>
-            <Sprout className="h-4 w-4 text-amber-600" />
-          </CardHeader>
-          <CardContent>
-            <div className="text-2xl font-bold text-foreground">
-              {myProducts.reduce((acc, p) => acc + p.quantity, 0)} kg
-            </div>
-          </CardContent>
-        </Card>
-        <Card className="bg-gradient-to-br from-blue-50 to-white border-blue-100">
-          <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium text-muted-foreground">Estimated Value</CardTitle>
-            <DollarSign className="h-4 w-4 text-blue-600" />
-          </CardHeader>
-          <CardContent>
-            <div className="text-2xl font-bold text-foreground">
-              ${myProducts.reduce((acc, p) => acc + (p.price * p.quantity), 0)}
-            </div>
-          </CardContent>
-        </Card>
+          {/* Stats Cards */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <Card className="bg-gradient-to-br from-green-50 to-white border-green-100">
+              <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+                <CardTitle className="text-sm font-medium text-muted-foreground">Total Listings</CardTitle>
+                <Package className="h-4 w-4 text-primary" />
+              </CardHeader>
+              <CardContent>
+                <div className="text-2xl font-bold text-foreground">{myProducts.length}</div>
+              </CardContent>
+            </Card>
+            <Card className="bg-gradient-to-br from-amber-50 to-white border-amber-100">
+              <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+                <CardTitle className="text-sm font-medium text-muted-foreground">Total Stock</CardTitle>
+                <Sprout className="h-4 w-4 text-amber-600" />
+              </CardHeader>
+              <CardContent>
+                <div className="text-2xl font-bold text-foreground">
+                  {myProducts.reduce((acc, p) => acc + p.quantity, 0)} kg
+                </div>
+              </CardContent>
+            </Card>
+            <Card className="bg-gradient-to-br from-blue-50 to-white border-blue-100">
+              <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+                <CardTitle className="text-sm font-medium text-muted-foreground">Estimated Value</CardTitle>
+                <DollarSign className="h-4 w-4 text-blue-600" />
+              </CardHeader>
+              <CardContent>
+                <div className="text-2xl font-bold text-foreground">
+                  ${myProducts.reduce((acc, p) => acc + (p.price * p.quantity), 0)}
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+
+        <div className="space-y-6">
+          <WeatherWidget />
+          <CropSuggestionPanel />
+        </div>
       </div>
 
       <h2 className="text-xl font-bold mt-8 mb-4">Your Listings</h2>
