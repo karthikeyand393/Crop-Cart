@@ -25,7 +25,7 @@ export function Navbar() {
             <Sprout className="h-5 w-5 text-primary transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110" />
           </div>
           <span className="hidden font-bold sm:inline-block text-xl tracking-tight text-primary">
-            AgriConnect
+            CropCart
           </span>
         </Link>
 
@@ -93,3 +93,4 @@ export function Navbar() {
     </header>
   );
 }
+

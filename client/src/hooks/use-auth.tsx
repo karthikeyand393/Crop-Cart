@@ -61,7 +61,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     onSuccess: (data: User) => {
       setUser(data);
       localStorage.setItem("agri_user", JSON.stringify(data));
-      toast({ title: "Account Created", description: "Welcome to AgriConnect!" });
+      toast({ title: "Account Created", description: "Welcome to CropCart!" });
       setLocation("/dashboard");
     },
     onError: () => {
@@ -96,3 +96,4 @@ export function useAuth() {
   if (!context) throw new Error("useAuth must be used within an AuthProvider");
   return context;
 }
+

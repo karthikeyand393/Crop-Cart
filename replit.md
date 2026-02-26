@@ -1,8 +1,8 @@
-# CropCart / AgriConnect — Smart Agriculture & Farm Marketplace Platform
+# CropCart / CropCart — Smart Agriculture & Farm Marketplace Platform
 
 ## Overview
 
-This is a full-stack web application for agricultural commerce, connecting farmers directly with consumers. The platform includes user authentication (farmer/consumer/admin roles), a product marketplace, shopping cart, order management, weather data integration, crop disease detection tools, voice-controlled navigation, and crop suggestions. The app is branded as "AgriConnect" in the UI and was originally conceived as "CropCart."
+This is a full-stack web application for agricultural commerce, connecting farmers directly with consumers. The platform includes user authentication (farmer/consumer/admin roles), a product marketplace, shopping cart, order management, weather data integration, crop disease detection tools, voice-controlled navigation, and crop suggestions. The app is branded as "CropCart" in the UI and was originally conceived as "CropCart."
 
 **Current State:** The project currently uses PostgreSQL with Drizzle ORM but there are attached instructions indicating the user wants to migrate to MongoDB with Mongoose. The PostgreSQL/Drizzle setup is still in place in the codebase. The user may request this migration — follow the instructions in the attached_assets files if asked.
 
