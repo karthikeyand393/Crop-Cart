@@ -21,6 +21,9 @@ export const products = pgTable("products", {
   image: text("image").notNull(),
   description: text("description"),
   farmerId: integer("farmer_id").notNull(),
+  currentPrice: integer("current_price"),
+  quantityAvailable:integer("quantity_available"),
+  lastPriceUpdated:timestamp("last_price_updated").defaultNow(),
 });
 
 export const orders = pgTable("orders", {
@@ -28,6 +31,10 @@ export const orders = pgTable("orders", {
   consumerId: integer("consumer_id").notNull(),
   status: text("status").notNull().default("pending"),
   totalAmount: integer("total_amount").notNull(),
+  paymentStatus: text("payment_status").notNull().default("pending"),
+  paymentMethod: text("payment_method"),
+  paymentId: text("payment_id"),
+  paidAt: timestamp("paid_at"),
   createdAt: timestamp("created_at").defaultNow(),
 });
 

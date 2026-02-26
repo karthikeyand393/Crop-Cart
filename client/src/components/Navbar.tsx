@@ -12,39 +12,37 @@ export function Navbar() {
   const [location] = useLocation();
   const { data: weather } = useWeather();
 
+  const navLinkClass = (path: string) =>
+    location === path
+      ? "text-primary ui-chip bg-emerald-50"
+      : "text-foreground/70 transition-colors hover:text-foreground";
+
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-16 items-center px-4 md:px-6">
-        <Link href="/" className="mr-6 flex items-center space-x-2">
-          <Sprout className="h-6 w-6 text-primary" />
+    <header className="sticky top-0 z-50 w-full px-2 pt-2 md:px-4 md:pt-3">
+      <div className="container ui-shell flex h-16 items-center px-4 md:px-6">
+        <Link href="/" className="mr-6 flex items-center space-x-2 group">
+          <div className="rounded-xl bg-emerald-50 p-1.5 border border-emerald-100">
+            <Sprout className="h-5 w-5 text-primary transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110" />
+          </div>
           <span className="hidden font-bold sm:inline-block text-xl tracking-tight text-primary">
             AgriConnect
           </span>
         </Link>
-        
+
         <nav className="flex flex-1 items-center justify-between space-x-2 md:justify-end">
           <div className="flex items-center space-x-4 md:space-x-6 text-sm font-medium">
             {user && (
               <>
-                <Link 
-                  href="/dashboard"
-                  className={location === "/dashboard" ? "text-primary" : "text-foreground/60 transition-colors hover:text-foreground"}
-                >
+                <Link href="/dashboard" className={navLinkClass("/dashboard")}>
                   Dashboard
                 </Link>
-                {user.role === 'consumer' && (
-                  <Link 
-                    href="/marketplace"
-                    className={location === "/marketplace" ? "text-primary" : "text-foreground/60 transition-colors hover:text-foreground"}
-                  >
+                {user.role === "consumer" && (
+                  <Link href="/marketplace" className={navLinkClass("/marketplace")}>
                     Marketplace
                   </Link>
                 )}
-                {user.role === 'farmer' && (
-                  <Link 
-                    href="/tools"
-                    className={location === "/tools" ? "text-primary" : "text-foreground/60 transition-colors hover:text-foreground"}
-                  >
+                {user.role === "farmer" && (
+                  <Link href="/tools" className={navLinkClass("/tools")}>
                     Tools & Disease Check
                   </Link>
                 )}
@@ -54,8 +52,8 @@ export function Navbar() {
 
           <div className="flex items-center space-x-4">
             {weather && (
-              <div className="hidden md:flex items-center text-xs text-muted-foreground bg-secondary/50 px-3 py-1.5 rounded-full">
-                {weather.condition.toLowerCase().includes('rain') ? (
+              <div className="hidden md:flex items-center text-xs text-muted-foreground bg-secondary/70 border border-amber-100/80 px-3 py-1.5 rounded-full hover-lift">
+                {weather.condition.toLowerCase().includes("rain") ? (
                   <CloudRain className="mr-2 h-4 w-4 text-blue-500" />
                 ) : (
                   <Sun className="mr-2 h-4 w-4 text-amber-500" />
@@ -66,8 +64,8 @@ export function Navbar() {
 
             {user ? (
               <>
-                {user.role === 'consumer' && (
-                   <Link href="/cart">
+                {user.role === "consumer" && (
+                  <Link href="/cart">
                     <Button variant="ghost" size="icon" className="relative">
                       <ShoppingCart className="h-5 w-5" />
                       {items.length > 0 && (
@@ -76,7 +74,7 @@ export function Navbar() {
                         </Badge>
                       )}
                     </Button>
-                   </Link>
+                  </Link>
                 )}
                 <Button variant="ghost" size="icon" onClick={logout} title="Logout">
                   <LogOut className="h-5 w-5" />

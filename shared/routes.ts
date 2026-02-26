@@ -63,6 +63,30 @@ export const api = {
         404: errorSchemas.notFound,
       },
     },
+    updateMarket: {
+      method: 'PATCH' as const,
+      path: '/api/products/:id/market' as const,
+      input: z.object({
+        farmerId: z.number(),
+        currentPrice: z.number().int().positive().optional(),
+        quantityAvailable: z.number().int().min(0).optional(),
+      }),
+      responses: {
+        200: z.custom<typeof products.$inferSelect>(),
+        400: errorSchemas.validation,
+        403: z.object({ message: z.string() }),
+        404: errorSchemas.notFound,
+      },
+    },
+    remove: {
+      method: 'DELETE' as const,
+      path: '/api/products/:id' as const,
+      responses: {
+        200: z.object({ success: z.boolean() }),
+        403: z.object({ message: z.string() }),
+        404: errorSchemas.notFound,
+      },
+    },
   },
   orders: {
     create: {
@@ -80,6 +104,18 @@ export const api = {
       responses: {
         201: z.custom<typeof orders.$inferSelect>(),
         400: errorSchemas.validation,
+      },
+    },
+    pay: {
+      method: 'POST' as const,
+      path: '/api/orders/:orderId/pay' as const,
+      input: z.object({
+        paymentMethod: z.enum(['upi', 'card', 'netbanking', 'cod']),
+      }),
+      responses: {
+        200: z.custom<typeof orders.$inferSelect>(),
+        400: errorSchemas.validation,
+        404: errorSchemas.notFound,
       },
     },
     list: {
@@ -111,12 +147,30 @@ export const api = {
     },
   },
   cropSuggestions: {
+    soilTypes: {
+      method: 'GET' as const,
+      path: '/api/crop-suggestions/soil-types' as const,
+      responses: {
+        200: z.array(z.object({
+          id: z.string(),
+          label: z.string(),
+          icon: z.string(),
+          characteristics: z.array(z.string()),
+          bestCrops: z.array(z.string()),
+        })),
+      },
+    },
     list: {
       method: 'GET' as const,
       path: '/api/crop-suggestions' as const,
       input: z.object({
+        mode: z.enum(["basic", "advanced"]).optional(),
+        soilType: z.enum(["clay", "sandy", "black", "red", "loamy", "laterite"]).optional(),
+        lat: z.coerce.number().optional(),
+        lon: z.coerce.number().optional(),
         temp: z.coerce.number().optional(),
         humidity: z.coerce.number().optional(),
+        rainChance: z.coerce.number().optional(),
       }).optional(),
       responses: {
         200: z.array(z.object({
@@ -139,6 +193,7 @@ export const api = {
           disease: z.string(),
           confidence: z.number(),
           treatment: z.string(),
+          healthy: z.boolean(),
         }),
       },
     },

@@ -21,7 +21,7 @@ export function useWeather() {
     }
   }, []);
 
-  return useQuery({
+  const query = useQuery({
     queryKey: [api.weather.get.path, coords?.lat, coords?.lon],
     queryFn: async () => {
       const params = new URLSearchParams();
@@ -36,4 +36,9 @@ export function useWeather() {
     enabled: true,
     refetchInterval: 300000, // 5 minutes
   });
+
+  return {
+    ...query,
+    coords,
+  };
 }

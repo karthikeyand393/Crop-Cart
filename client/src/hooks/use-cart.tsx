@@ -5,7 +5,7 @@ type CartItem = Product & { quantity: number };
 
 type CartContextType = {
   items: CartItem[];
-  addItem: (product: Product) => void;
+  addItem: (product: Product) => boolean;
   removeItem: (productId: number) => void;
   clearCart: () => void;
   total: number;
@@ -17,15 +17,23 @@ export function CartProvider({ children }: { children: ReactNode }) {
   const [items, setItems] = useState<CartItem[]>([]);
 
   const addItem = (product: Product) => {
+    const maxAvailable = product.quantityAvailable ?? product.quantity;
+    const existing = items.find((item) => item.id === product.id);
+    const existingQty = existing?.quantity ?? 0;
+    if (existingQty >= maxAvailable) {
+      return false;
+    }
+
     setItems((prev) => {
-      const existing = prev.find((item) => item.id === product.id);
-      if (existing) {
+      const current = prev.find((item) => item.id === product.id);
+      if (current) {
         return prev.map((item) =>
-          item.id === product.id ? { ...item, quantity: item.quantity + 1 } : item
+          item.id === product.id ? { ...item, quantity: item.quantity + 1 } : item,
         );
       }
       return [...prev, { ...product, quantity: 1 }];
     });
+    return true;
   };
 
   const removeItem = (productId: number) => {
@@ -34,7 +42,10 @@ export function CartProvider({ children }: { children: ReactNode }) {
 
   const clearCart = () => setItems([]);
 
-  const total = items.reduce((sum, item) => sum + item.price * item.quantity, 0);
+  const total = items.reduce(
+    (sum, item) => sum + (item.currentPrice ?? item.price) * item.quantity,
+    0,
+  );
 
   return (
     <CartContext.Provider value={{ items, addItem, removeItem, clearCart, total }}>

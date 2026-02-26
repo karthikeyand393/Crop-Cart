@@ -31,9 +31,13 @@ function ProtectedRoute({ component: Component }: { component: React.ComponentTy
 
 function Router() {
   return (
-    <div className="min-h-screen bg-background flex flex-col">
+    <div className="min-h-screen bg-background flex flex-col relative overflow-hidden">
+      <div className="pointer-events-none absolute inset-0 fx-grid opacity-55" />
+      <div className="pointer-events-none absolute -top-20 -left-20 h-64 w-64 rounded-full bg-primary/20 blur-3xl animate-float-slow" />
+      <div className="pointer-events-none absolute top-20 right-6 h-72 w-72 rounded-full bg-amber-200/35 blur-3xl animate-pulse-glow" />
+      <div className="pointer-events-none absolute bottom-0 left-1/2 h-64 w-[70%] -translate-x-1/2 rounded-full bg-emerald-100/35 blur-3xl" />
       <Navbar />
-      <main className="flex-1 container mx-auto px-4 py-8">
+      <main className="flex-1 container mx-auto px-4 py-8 relative">
         <Switch>
           <Route path="/" component={Login} />
           <Route path="/login" component={Login} />

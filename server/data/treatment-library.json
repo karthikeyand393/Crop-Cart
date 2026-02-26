@@ -1,0 +1,2252 @@
+﻿[
+    {
+        "disease":  "Rice Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "rice nitrogen deficiency",
+                        "Rice Nitrogen Deficiency disease",
+                        "nitrogen deficiency in rice"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for rice crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Rice Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "rice phosphorus deficiency",
+                        "Rice Phosphorus Deficiency disease",
+                        "phosphorus deficiency in rice"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for rice crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Rice Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "rice potassium deficiency",
+                        "Rice Potassium Deficiency disease",
+                        "potassium deficiency in rice"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for rice crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Rice Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "rice iron deficiency",
+                        "Rice Iron Deficiency disease",
+                        "iron deficiency in rice"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for rice crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Rice Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "rice zinc deficiency",
+                        "Rice Zinc Deficiency disease",
+                        "zinc deficiency in rice"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for rice crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Rice Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "rice leaf spot",
+                        "Rice Leaf Spot disease",
+                        "leaf spot in rice"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for rice crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Rice Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "rice early blight",
+                        "Rice Early Blight disease",
+                        "early blight in rice"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for rice crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Rice Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "rice powdery mildew",
+                        "Rice Powdery Mildew disease",
+                        "powdery mildew in rice"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for rice crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Rice Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "rice bacterial leaf blight",
+                        "Rice Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in rice"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for rice crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Rice Rust",
+        "aliases":  [
+                        "rust",
+                        "rice rust",
+                        "Rice Rust disease",
+                        "rust in rice"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for rice crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    },
+    {
+        "disease":  "Wheat Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "wheat nitrogen deficiency",
+                        "Wheat Nitrogen Deficiency disease",
+                        "nitrogen deficiency in wheat"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for wheat crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Wheat Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "wheat phosphorus deficiency",
+                        "Wheat Phosphorus Deficiency disease",
+                        "phosphorus deficiency in wheat"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for wheat crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Wheat Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "wheat potassium deficiency",
+                        "Wheat Potassium Deficiency disease",
+                        "potassium deficiency in wheat"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for wheat crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Wheat Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "wheat iron deficiency",
+                        "Wheat Iron Deficiency disease",
+                        "iron deficiency in wheat"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for wheat crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Wheat Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "wheat zinc deficiency",
+                        "Wheat Zinc Deficiency disease",
+                        "zinc deficiency in wheat"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for wheat crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Wheat Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "wheat leaf spot",
+                        "Wheat Leaf Spot disease",
+                        "leaf spot in wheat"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for wheat crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Wheat Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "wheat early blight",
+                        "Wheat Early Blight disease",
+                        "early blight in wheat"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for wheat crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Wheat Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "wheat powdery mildew",
+                        "Wheat Powdery Mildew disease",
+                        "powdery mildew in wheat"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for wheat crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Wheat Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "wheat bacterial leaf blight",
+                        "Wheat Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in wheat"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for wheat crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Wheat Rust",
+        "aliases":  [
+                        "rust",
+                        "wheat rust",
+                        "Wheat Rust disease",
+                        "rust in wheat"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for wheat crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    },
+    {
+        "disease":  "Maize Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "maize nitrogen deficiency",
+                        "Maize Nitrogen Deficiency disease",
+                        "nitrogen deficiency in maize"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for maize crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Maize Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "maize phosphorus deficiency",
+                        "Maize Phosphorus Deficiency disease",
+                        "phosphorus deficiency in maize"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for maize crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Maize Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "maize potassium deficiency",
+                        "Maize Potassium Deficiency disease",
+                        "potassium deficiency in maize"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for maize crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Maize Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "maize iron deficiency",
+                        "Maize Iron Deficiency disease",
+                        "iron deficiency in maize"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for maize crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Maize Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "maize zinc deficiency",
+                        "Maize Zinc Deficiency disease",
+                        "zinc deficiency in maize"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for maize crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Maize Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "maize leaf spot",
+                        "Maize Leaf Spot disease",
+                        "leaf spot in maize"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for maize crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Maize Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "maize early blight",
+                        "Maize Early Blight disease",
+                        "early blight in maize"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for maize crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Maize Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "maize powdery mildew",
+                        "Maize Powdery Mildew disease",
+                        "powdery mildew in maize"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for maize crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Maize Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "maize bacterial leaf blight",
+                        "Maize Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in maize"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for maize crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Maize Rust",
+        "aliases":  [
+                        "rust",
+                        "maize rust",
+                        "Maize Rust disease",
+                        "rust in maize"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for maize crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    },
+    {
+        "disease":  "Tomato Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "tomato nitrogen deficiency",
+                        "Tomato Nitrogen Deficiency disease",
+                        "nitrogen deficiency in tomato"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for tomato crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Tomato Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "tomato phosphorus deficiency",
+                        "Tomato Phosphorus Deficiency disease",
+                        "phosphorus deficiency in tomato"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for tomato crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Tomato Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "tomato potassium deficiency",
+                        "Tomato Potassium Deficiency disease",
+                        "potassium deficiency in tomato"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for tomato crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Tomato Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "tomato iron deficiency",
+                        "Tomato Iron Deficiency disease",
+                        "iron deficiency in tomato"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for tomato crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Tomato Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "tomato zinc deficiency",
+                        "Tomato Zinc Deficiency disease",
+                        "zinc deficiency in tomato"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for tomato crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Tomato Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "tomato leaf spot",
+                        "Tomato Leaf Spot disease",
+                        "leaf spot in tomato"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for tomato crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Tomato Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "tomato early blight",
+                        "Tomato Early Blight disease",
+                        "early blight in tomato"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for tomato crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Tomato Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "tomato powdery mildew",
+                        "Tomato Powdery Mildew disease",
+                        "powdery mildew in tomato"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for tomato crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Tomato Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "tomato bacterial leaf blight",
+                        "Tomato Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in tomato"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for tomato crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Tomato Rust",
+        "aliases":  [
+                        "rust",
+                        "tomato rust",
+                        "Tomato Rust disease",
+                        "rust in tomato"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for tomato crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    },
+    {
+        "disease":  "Potato Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "potato nitrogen deficiency",
+                        "Potato Nitrogen Deficiency disease",
+                        "nitrogen deficiency in potato"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for potato crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Potato Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "potato phosphorus deficiency",
+                        "Potato Phosphorus Deficiency disease",
+                        "phosphorus deficiency in potato"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for potato crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Potato Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "potato potassium deficiency",
+                        "Potato Potassium Deficiency disease",
+                        "potassium deficiency in potato"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for potato crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Potato Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "potato iron deficiency",
+                        "Potato Iron Deficiency disease",
+                        "iron deficiency in potato"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for potato crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Potato Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "potato zinc deficiency",
+                        "Potato Zinc Deficiency disease",
+                        "zinc deficiency in potato"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for potato crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Potato Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "potato leaf spot",
+                        "Potato Leaf Spot disease",
+                        "leaf spot in potato"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for potato crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Potato Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "potato early blight",
+                        "Potato Early Blight disease",
+                        "early blight in potato"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for potato crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Potato Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "potato powdery mildew",
+                        "Potato Powdery Mildew disease",
+                        "powdery mildew in potato"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for potato crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Potato Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "potato bacterial leaf blight",
+                        "Potato Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in potato"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for potato crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Potato Rust",
+        "aliases":  [
+                        "rust",
+                        "potato rust",
+                        "Potato Rust disease",
+                        "rust in potato"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for potato crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    },
+    {
+        "disease":  "Cotton Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "cotton nitrogen deficiency",
+                        "Cotton Nitrogen Deficiency disease",
+                        "nitrogen deficiency in cotton"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for cotton crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Cotton Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "cotton phosphorus deficiency",
+                        "Cotton Phosphorus Deficiency disease",
+                        "phosphorus deficiency in cotton"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for cotton crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Cotton Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "cotton potassium deficiency",
+                        "Cotton Potassium Deficiency disease",
+                        "potassium deficiency in cotton"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for cotton crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Cotton Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "cotton iron deficiency",
+                        "Cotton Iron Deficiency disease",
+                        "iron deficiency in cotton"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for cotton crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Cotton Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "cotton zinc deficiency",
+                        "Cotton Zinc Deficiency disease",
+                        "zinc deficiency in cotton"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for cotton crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Cotton Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "cotton leaf spot",
+                        "Cotton Leaf Spot disease",
+                        "leaf spot in cotton"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for cotton crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Cotton Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "cotton early blight",
+                        "Cotton Early Blight disease",
+                        "early blight in cotton"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for cotton crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Cotton Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "cotton powdery mildew",
+                        "Cotton Powdery Mildew disease",
+                        "powdery mildew in cotton"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for cotton crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Cotton Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "cotton bacterial leaf blight",
+                        "Cotton Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in cotton"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for cotton crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Cotton Rust",
+        "aliases":  [
+                        "rust",
+                        "cotton rust",
+                        "Cotton Rust disease",
+                        "rust in cotton"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for cotton crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    },
+    {
+        "disease":  "Soybean Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "soybean nitrogen deficiency",
+                        "Soybean Nitrogen Deficiency disease",
+                        "nitrogen deficiency in soybean"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for soybean crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Soybean Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "soybean phosphorus deficiency",
+                        "Soybean Phosphorus Deficiency disease",
+                        "phosphorus deficiency in soybean"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for soybean crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Soybean Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "soybean potassium deficiency",
+                        "Soybean Potassium Deficiency disease",
+                        "potassium deficiency in soybean"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for soybean crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Soybean Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "soybean iron deficiency",
+                        "Soybean Iron Deficiency disease",
+                        "iron deficiency in soybean"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for soybean crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Soybean Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "soybean zinc deficiency",
+                        "Soybean Zinc Deficiency disease",
+                        "zinc deficiency in soybean"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for soybean crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Soybean Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "soybean leaf spot",
+                        "Soybean Leaf Spot disease",
+                        "leaf spot in soybean"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for soybean crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Soybean Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "soybean early blight",
+                        "Soybean Early Blight disease",
+                        "early blight in soybean"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for soybean crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Soybean Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "soybean powdery mildew",
+                        "Soybean Powdery Mildew disease",
+                        "powdery mildew in soybean"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for soybean crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Soybean Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "soybean bacterial leaf blight",
+                        "Soybean Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in soybean"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for soybean crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Soybean Rust",
+        "aliases":  [
+                        "rust",
+                        "soybean rust",
+                        "Soybean Rust disease",
+                        "rust in soybean"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for soybean crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    },
+    {
+        "disease":  "Groundnut Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "groundnut nitrogen deficiency",
+                        "Groundnut Nitrogen Deficiency disease",
+                        "nitrogen deficiency in groundnut"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for groundnut crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Groundnut Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "groundnut phosphorus deficiency",
+                        "Groundnut Phosphorus Deficiency disease",
+                        "phosphorus deficiency in groundnut"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for groundnut crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Groundnut Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "groundnut potassium deficiency",
+                        "Groundnut Potassium Deficiency disease",
+                        "potassium deficiency in groundnut"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for groundnut crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Groundnut Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "groundnut iron deficiency",
+                        "Groundnut Iron Deficiency disease",
+                        "iron deficiency in groundnut"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for groundnut crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Groundnut Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "groundnut zinc deficiency",
+                        "Groundnut Zinc Deficiency disease",
+                        "zinc deficiency in groundnut"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for groundnut crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Groundnut Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "groundnut leaf spot",
+                        "Groundnut Leaf Spot disease",
+                        "leaf spot in groundnut"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for groundnut crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Groundnut Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "groundnut early blight",
+                        "Groundnut Early Blight disease",
+                        "early blight in groundnut"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for groundnut crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Groundnut Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "groundnut powdery mildew",
+                        "Groundnut Powdery Mildew disease",
+                        "powdery mildew in groundnut"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for groundnut crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Groundnut Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "groundnut bacterial leaf blight",
+                        "Groundnut Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in groundnut"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for groundnut crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Groundnut Rust",
+        "aliases":  [
+                        "rust",
+                        "groundnut rust",
+                        "Groundnut Rust disease",
+                        "rust in groundnut"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for groundnut crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    },
+    {
+        "disease":  "Sugarcane Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "sugarcane nitrogen deficiency",
+                        "Sugarcane Nitrogen Deficiency disease",
+                        "nitrogen deficiency in sugarcane"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for sugarcane crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Sugarcane Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "sugarcane phosphorus deficiency",
+                        "Sugarcane Phosphorus Deficiency disease",
+                        "phosphorus deficiency in sugarcane"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for sugarcane crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Sugarcane Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "sugarcane potassium deficiency",
+                        "Sugarcane Potassium Deficiency disease",
+                        "potassium deficiency in sugarcane"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for sugarcane crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Sugarcane Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "sugarcane iron deficiency",
+                        "Sugarcane Iron Deficiency disease",
+                        "iron deficiency in sugarcane"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for sugarcane crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Sugarcane Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "sugarcane zinc deficiency",
+                        "Sugarcane Zinc Deficiency disease",
+                        "zinc deficiency in sugarcane"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for sugarcane crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Sugarcane Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "sugarcane leaf spot",
+                        "Sugarcane Leaf Spot disease",
+                        "leaf spot in sugarcane"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for sugarcane crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Sugarcane Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "sugarcane early blight",
+                        "Sugarcane Early Blight disease",
+                        "early blight in sugarcane"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for sugarcane crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Sugarcane Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "sugarcane powdery mildew",
+                        "Sugarcane Powdery Mildew disease",
+                        "powdery mildew in sugarcane"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for sugarcane crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Sugarcane Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "sugarcane bacterial leaf blight",
+                        "Sugarcane Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in sugarcane"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for sugarcane crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Sugarcane Rust",
+        "aliases":  [
+                        "rust",
+                        "sugarcane rust",
+                        "Sugarcane Rust disease",
+                        "rust in sugarcane"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for sugarcane crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    },
+    {
+        "disease":  "Millets Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "millets nitrogen deficiency",
+                        "Millets Nitrogen Deficiency disease",
+                        "nitrogen deficiency in millets"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for millets crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Millets Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "millets phosphorus deficiency",
+                        "Millets Phosphorus Deficiency disease",
+                        "phosphorus deficiency in millets"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for millets crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Millets Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "millets potassium deficiency",
+                        "Millets Potassium Deficiency disease",
+                        "potassium deficiency in millets"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for millets crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Millets Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "millets iron deficiency",
+                        "Millets Iron Deficiency disease",
+                        "iron deficiency in millets"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for millets crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Millets Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "millets zinc deficiency",
+                        "Millets Zinc Deficiency disease",
+                        "zinc deficiency in millets"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for millets crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Millets Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "millets leaf spot",
+                        "Millets Leaf Spot disease",
+                        "leaf spot in millets"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for millets crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Millets Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "millets early blight",
+                        "Millets Early Blight disease",
+                        "early blight in millets"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for millets crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Millets Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "millets powdery mildew",
+                        "Millets Powdery Mildew disease",
+                        "powdery mildew in millets"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for millets crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Millets Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "millets bacterial leaf blight",
+                        "Millets Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in millets"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for millets crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Millets Rust",
+        "aliases":  [
+                        "rust",
+                        "millets rust",
+                        "Millets Rust disease",
+                        "rust in millets"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for millets crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    },
+    {
+        "disease":  "Pulses Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "pulses nitrogen deficiency",
+                        "Pulses Nitrogen Deficiency disease",
+                        "nitrogen deficiency in pulses"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for pulses crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Pulses Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "pulses phosphorus deficiency",
+                        "Pulses Phosphorus Deficiency disease",
+                        "phosphorus deficiency in pulses"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for pulses crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Pulses Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "pulses potassium deficiency",
+                        "Pulses Potassium Deficiency disease",
+                        "potassium deficiency in pulses"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for pulses crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Pulses Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "pulses iron deficiency",
+                        "Pulses Iron Deficiency disease",
+                        "iron deficiency in pulses"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for pulses crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Pulses Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "pulses zinc deficiency",
+                        "Pulses Zinc Deficiency disease",
+                        "zinc deficiency in pulses"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for pulses crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Pulses Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "pulses leaf spot",
+                        "Pulses Leaf Spot disease",
+                        "leaf spot in pulses"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for pulses crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Pulses Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "pulses early blight",
+                        "Pulses Early Blight disease",
+                        "early blight in pulses"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for pulses crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Pulses Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "pulses powdery mildew",
+                        "Pulses Powdery Mildew disease",
+                        "powdery mildew in pulses"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for pulses crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Pulses Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "pulses bacterial leaf blight",
+                        "Pulses Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in pulses"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for pulses crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Pulses Rust",
+        "aliases":  [
+                        "rust",
+                        "pulses rust",
+                        "Pulses Rust disease",
+                        "rust in pulses"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for pulses crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    },
+    {
+        "disease":  "Sunflower Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "sunflower nitrogen deficiency",
+                        "Sunflower Nitrogen Deficiency disease",
+                        "nitrogen deficiency in sunflower"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for sunflower crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Sunflower Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "sunflower phosphorus deficiency",
+                        "Sunflower Phosphorus Deficiency disease",
+                        "phosphorus deficiency in sunflower"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for sunflower crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Sunflower Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "sunflower potassium deficiency",
+                        "Sunflower Potassium Deficiency disease",
+                        "potassium deficiency in sunflower"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for sunflower crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Sunflower Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "sunflower iron deficiency",
+                        "Sunflower Iron Deficiency disease",
+                        "iron deficiency in sunflower"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for sunflower crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Sunflower Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "sunflower zinc deficiency",
+                        "Sunflower Zinc Deficiency disease",
+                        "zinc deficiency in sunflower"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for sunflower crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Sunflower Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "sunflower leaf spot",
+                        "Sunflower Leaf Spot disease",
+                        "leaf spot in sunflower"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for sunflower crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Sunflower Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "sunflower early blight",
+                        "Sunflower Early Blight disease",
+                        "early blight in sunflower"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for sunflower crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Sunflower Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "sunflower powdery mildew",
+                        "Sunflower Powdery Mildew disease",
+                        "powdery mildew in sunflower"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for sunflower crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Sunflower Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "sunflower bacterial leaf blight",
+                        "Sunflower Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in sunflower"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for sunflower crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Sunflower Rust",
+        "aliases":  [
+                        "rust",
+                        "sunflower rust",
+                        "Sunflower Rust disease",
+                        "rust in sunflower"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for sunflower crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    },
+    {
+        "disease":  "Chili Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "chili nitrogen deficiency",
+                        "Chili Nitrogen Deficiency disease",
+                        "nitrogen deficiency in chili"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for chili crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Chili Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "chili phosphorus deficiency",
+                        "Chili Phosphorus Deficiency disease",
+                        "phosphorus deficiency in chili"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for chili crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Chili Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "chili potassium deficiency",
+                        "Chili Potassium Deficiency disease",
+                        "potassium deficiency in chili"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for chili crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Chili Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "chili iron deficiency",
+                        "Chili Iron Deficiency disease",
+                        "iron deficiency in chili"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for chili crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Chili Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "chili zinc deficiency",
+                        "Chili Zinc Deficiency disease",
+                        "zinc deficiency in chili"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for chili crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Chili Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "chili leaf spot",
+                        "Chili Leaf Spot disease",
+                        "leaf spot in chili"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for chili crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Chili Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "chili early blight",
+                        "Chili Early Blight disease",
+                        "early blight in chili"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for chili crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Chili Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "chili powdery mildew",
+                        "Chili Powdery Mildew disease",
+                        "powdery mildew in chili"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for chili crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Chili Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "chili bacterial leaf blight",
+                        "Chili Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in chili"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for chili crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Chili Rust",
+        "aliases":  [
+                        "rust",
+                        "chili rust",
+                        "Chili Rust disease",
+                        "rust in chili"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for chili crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    },
+    {
+        "disease":  "Onion Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "onion nitrogen deficiency",
+                        "Onion Nitrogen Deficiency disease",
+                        "nitrogen deficiency in onion"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for onion crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Onion Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "onion phosphorus deficiency",
+                        "Onion Phosphorus Deficiency disease",
+                        "phosphorus deficiency in onion"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for onion crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Onion Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "onion potassium deficiency",
+                        "Onion Potassium Deficiency disease",
+                        "potassium deficiency in onion"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for onion crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Onion Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "onion iron deficiency",
+                        "Onion Iron Deficiency disease",
+                        "iron deficiency in onion"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for onion crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Onion Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "onion zinc deficiency",
+                        "Onion Zinc Deficiency disease",
+                        "zinc deficiency in onion"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for onion crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Onion Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "onion leaf spot",
+                        "Onion Leaf Spot disease",
+                        "leaf spot in onion"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for onion crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Onion Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "onion early blight",
+                        "Onion Early Blight disease",
+                        "early blight in onion"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for onion crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Onion Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "onion powdery mildew",
+                        "Onion Powdery Mildew disease",
+                        "powdery mildew in onion"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for onion crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Onion Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "onion bacterial leaf blight",
+                        "Onion Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in onion"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for onion crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Onion Rust",
+        "aliases":  [
+                        "rust",
+                        "onion rust",
+                        "Onion Rust disease",
+                        "rust in onion"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for onion crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    },
+    {
+        "disease":  "Brinjal Nitrogen Deficiency",
+        "aliases":  [
+                        "nitrogen deficiency",
+                        "brinjal nitrogen deficiency",
+                        "Brinjal Nitrogen Deficiency disease",
+                        "nitrogen deficiency in brinjal"
+                    ],
+        "treatment":  "Use split nitrogen feeding with organic manure support to restore leaf vigor for brinjal crops.",
+        "remedies":  [
+                         "Apply recommended urea dose in 2-3 splits",
+                         "Add well-decomposed compost around root zone",
+                         "Irrigate lightly after fertilizer to improve uptake"
+                     ]
+    },
+    {
+        "disease":  "Brinjal Phosphorus Deficiency",
+        "aliases":  [
+                        "phosphorus deficiency",
+                        "brinjal phosphorus deficiency",
+                        "Brinjal Phosphorus Deficiency disease",
+                        "phosphorus deficiency in brinjal"
+                    ],
+        "treatment":  "Improve phosphorus availability with basal application and root-zone management for brinjal crops.",
+        "remedies":  [
+                         "Apply DAP or SSP as basal dressing",
+                         "Keep soil near neutral pH for better uptake",
+                         "Use phosphate-solubilizing biofertilizer"
+                     ]
+    },
+    {
+        "disease":  "Brinjal Potassium Deficiency",
+        "aliases":  [
+                        "potassium deficiency",
+                        "brinjal potassium deficiency",
+                        "Brinjal Potassium Deficiency disease",
+                        "potassium deficiency in brinjal"
+                    ],
+        "treatment":  "Correct potassium imbalance to improve stress tolerance and grain/fruit filling for brinjal crops.",
+        "remedies":  [
+                         "Apply MOP/SOP as per crop stage",
+                         "Maintain regular irrigation to aid K movement",
+                         "Avoid excessive nitrogen-only fertilization"
+                     ]
+    },
+    {
+        "disease":  "Brinjal Iron Deficiency",
+        "aliases":  [
+                        "iron deficiency",
+                        "brinjal iron deficiency",
+                        "Brinjal Iron Deficiency disease",
+                        "iron deficiency in brinjal"
+                    ],
+        "treatment":  "Address chlorosis by supplying iron and correcting alkaline stress for brinjal crops.",
+        "remedies":  [
+                         "Use iron chelate foliar spray",
+                         "Add organic matter to improve micronutrient retention",
+                         "Avoid prolonged waterlogging"
+                     ]
+    },
+    {
+        "disease":  "Brinjal Zinc Deficiency",
+        "aliases":  [
+                        "zinc deficiency",
+                        "brinjal zinc deficiency",
+                        "Brinjal Zinc Deficiency disease",
+                        "zinc deficiency in brinjal"
+                    ],
+        "treatment":  "Restore zinc levels for healthy leaf expansion and tillering for brinjal crops.",
+        "remedies":  [
+                         "Apply zinc sulfate in soil or foliar form",
+                         "Repeat low-dose foliar spray after 10-14 days",
+                         "Incorporate compost/vermicompost"
+                     ]
+    },
+    {
+        "disease":  "Brinjal Leaf Spot",
+        "aliases":  [
+                        "leaf spot",
+                        "brinjal leaf spot",
+                        "Brinjal Leaf Spot disease",
+                        "leaf spot in brinjal"
+                    ],
+        "treatment":  "Suppress foliar fungal spread with sanitation and protectant sprays for brinjal crops.",
+        "remedies":  [
+                         "Remove and destroy infected leaves",
+                         "Avoid overhead irrigation",
+                         "Spray crop-approved fungicide at label interval"
+                     ]
+    },
+    {
+        "disease":  "Brinjal Early Blight",
+        "aliases":  [
+                        "early blight",
+                        "brinjal early blight",
+                        "Brinjal Early Blight disease",
+                        "early blight in brinjal"
+                    ],
+        "treatment":  "Manage blight by reducing canopy moisture and protecting foliage for brinjal crops.",
+        "remedies":  [
+                         "Prune lower infected foliage",
+                         "Rotate with non-host crops",
+                         "Use blight-targeted fungicide alternation"
+                     ]
+    },
+    {
+        "disease":  "Brinjal Powdery Mildew",
+        "aliases":  [
+                        "powdery mildew",
+                        "brinjal powdery mildew",
+                        "Brinjal Powdery Mildew disease",
+                        "powdery mildew in brinjal"
+                    ],
+        "treatment":  "Lower humidity pressure and treat early with suitable protectants for brinjal crops.",
+        "remedies":  [
+                         "Improve air circulation around canopy",
+                         "Spray sulfur/bicarbonate products safely",
+                         "Avoid excess late-evening irrigation"
+                     ]
+    },
+    {
+        "disease":  "Brinjal Bacterial Leaf Blight",
+        "aliases":  [
+                        "bacterial leaf blight",
+                        "brinjal bacterial leaf blight",
+                        "Brinjal Bacterial Leaf Blight disease",
+                        "bacterial leaf blight in brinjal"
+                    ],
+        "treatment":  "Reduce bacterial inoculum and spread through hygiene and water control for brinjal crops.",
+        "remedies":  [
+                         "Use clean seed/seedlings and sanitized tools",
+                         "Avoid field work when foliage is wet",
+                         "Apply copper-based bactericide if recommended"
+                     ]
+    },
+    {
+        "disease":  "Brinjal Rust",
+        "aliases":  [
+                        "rust",
+                        "brinjal rust",
+                        "Brinjal Rust disease",
+                        "rust in brinjal"
+                    ],
+        "treatment":  "Contain rust infection quickly with crop-specific rust management for brinjal crops.",
+        "remedies":  [
+                         "Scout regularly and remove heavily infected leaves",
+                         "Reduce leaf wetness duration",
+                         "Apply rust fungicide with resistance rotation"
+                     ]
+    }
+]

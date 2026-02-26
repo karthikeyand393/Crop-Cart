@@ -1,5 +1,5 @@
 import { useAuth } from "@/hooks/use-auth";
-import { useProducts, useCreateProduct } from "@/hooks/use-products";
+import { useProducts, useCreateProduct, useUpdateProductMarket, useDeleteProduct } from "@/hooks/use-products";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -9,21 +9,22 @@ import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from 
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { insertProductSchema } from "@shared/schema";
-import { Plus, Package, DollarSign, Sprout, ShoppingBag, TrendingUp, Sun, CloudRain, Thermometer, Droplets } from "lucide-react";
+import { Plus, Package, DollarSign, Sprout, ShoppingBag, TrendingUp, Sun, CloudRain, Droplets } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import { api, buildUrl } from "@shared/routes";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { useWeather } from "@/hooks/use-weather";
+import { useToast } from "@/hooks/use-toast";
+import { motionTiming, transitions } from "@/lib/motion";
 
-function WeatherWidget() {
-  const { data: weather, isLoading } = useWeather();
+function WeatherWidget({ weather, isLoading }: { weather: any; isLoading: boolean }) {
 
-  if (isLoading) return <Card className="animate-pulse h-32" />;
+  if (isLoading) return <Card className="h-32 ui-skeleton" />;
   if (!weather) return null;
 
   return (
-    <Card className="bg-gradient-to-br from-blue-500 to-blue-600 text-white border-none shadow-lg overflow-hidden relative">
+    <Card className="bg-gradient-to-br from-blue-500 to-blue-600 text-white border-none shadow-lg overflow-hidden relative fx-card hover-lift">
       <div className="absolute top-0 right-0 p-4 opacity-20">
         {weather.condition.toLowerCase().includes('rain') ? <CloudRain size={80} /> : <Sun size={80} />}
       </div>
@@ -46,32 +47,101 @@ function WeatherWidget() {
   );
 }
 
-function CropSuggestionPanel() {
-  const { data: suggestions, isLoading } = useQuery({
-    queryKey: [api.cropSuggestions.list.path],
+function CropSuggestionPanel({
+  coords,
+  weather,
+}: {
+  coords: { lat: number; lon: number } | null;
+  weather: { temp: number; humidity: number } | undefined;
+}) {
+  const [mode, setMode] = useState<"basic" | "advanced">("basic");
+  const [soilType, setSoilType] = useState<string>("");
+
+  const { data: soilTypes } = useQuery({
+    queryKey: [api.cropSuggestions.soilTypes.path],
     queryFn: async () => {
-      const res = await fetch(api.cropSuggestions.list.path);
+      const res = await fetch(api.cropSuggestions.soilTypes.path);
+      if (!res.ok) throw new Error("Failed to load soil types");
+      return api.cropSuggestions.soilTypes.responses[200].parse(await res.json());
+    },
+  });
+
+  const { data: suggestions, isLoading } = useQuery({
+    queryKey: [api.cropSuggestions.list.path, mode, soilType, coords?.lat, coords?.lon, weather?.temp, weather?.humidity],
+    queryFn: async () => {
+      const params = new URLSearchParams();
+      params.append("mode", mode);
+      if (mode === "advanced" && soilType) {
+        params.append("soilType", soilType);
+      }
+      if (coords) {
+        params.append("lat", coords.lat.toString());
+        params.append("lon", coords.lon.toString());
+      } else if (weather) {
+        params.append("temp", weather.temp.toString());
+        params.append("humidity", weather.humidity.toString());
+      }
+      const url = params.toString() ? `${api.cropSuggestions.list.path}?${params.toString()}` : api.cropSuggestions.list.path;
+      const res = await fetch(url);
       if (!res.ok) throw new Error("Failed to fetch suggestions");
       return api.cropSuggestions.list.responses[200].parse(await res.json());
-    }
+    },
+    enabled: (!!coords || !!weather) && (mode === "basic" || !!soilType),
   });
 
   return (
-    <Card className="border-primary/20 bg-primary/5">
+    <Card className="border-primary/20 bg-primary/5 fx-card hover-lift">
       <CardHeader className="pb-2">
         <CardTitle className="text-lg flex items-center gap-2 text-primary">
           <Sprout className="h-5 w-5" /> Recommended Crops
         </CardTitle>
+        <div className="mt-2 flex items-center gap-2">
+          <Button
+            type="button"
+            size="sm"
+            variant={mode === "basic" ? "default" : "outline"}
+            onClick={() => setMode("basic")}
+          >
+            Basic
+          </Button>
+          <Button
+            type="button"
+            size="sm"
+            variant={mode === "advanced" ? "default" : "outline"}
+            onClick={() => setMode("advanced")}
+          >
+            Advanced
+          </Button>
+        </div>
+        {mode === "advanced" && (
+          <div className="mt-2">
+            <Label className="text-xs">Select Soil Type</Label>
+            <select
+              className="mt-1 w-full rounded-md border border-input bg-white px-3 py-2 text-sm"
+              value={soilType}
+              onChange={(e) => setSoilType(e.target.value)}
+            >
+              <option value="">Choose soil type</option>
+              {soilTypes?.map((soil) => (
+                <option key={soil.id} value={soil.id}>
+                  {soil.icon} {soil.label}
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
       </CardHeader>
       <CardContent>
         {isLoading ? (
           <div className="space-y-2">
-            {[1, 2].map(i => <div key={i} className="h-12 bg-primary/10 rounded animate-pulse" />)}
+            {[1, 2].map(i => <div key={i} className="h-12 rounded ui-skeleton" />)}
           </div>
+        ) : mode === "advanced" && !soilType ? (
+          <p className="text-sm text-muted-foreground">Pick a soil type to get advanced recommendations.</p>
         ) : (
           <div className="space-y-3">
-            {suggestions?.slice(0, 3).map((s, i) => (
-              <div key={i} className="p-2 bg-white rounded-md border border-primary/10 shadow-sm">
+            {suggestions?.slice(0, 6).map((s, i) => (
+              <div key={i} className="p-2 bg-white rounded-md border border-primary/10 shadow-sm hover-lift">
                 <div className="flex justify-between items-center">
                   <span className="font-bold text-sm text-primary">{s.crop}</span>
                   <span className="text-[10px] px-1.5 py-0.5 bg-primary/10 text-primary rounded-full">{s.season}</span>
@@ -90,11 +160,63 @@ function FarmerDashboard() {
   const { user } = useAuth();
   const { data: products, isLoading } = useProducts();
   const createProduct = useCreateProduct();
+  const updateProductMarket = useUpdateProductMarket();
+  const deleteProduct = useDeleteProduct();
+  const { toast } = useToast();
+  const weatherQuery = useWeather();
   const [open, setOpen] = useState(false);
-  const [isUploading, setIsUploading] = useState(false);
+  const [marketEdits, setMarketEdits] = useState<Record<number, { currentPrice: number; quantityAvailable: number }>>({});
 
   // Filter products for this farmer (simple client-side filter for demo)
   const myProducts = products?.filter(p => p.farmerId === user?.id) || [];
+
+  const handleMarketField = (productId: number, key: "currentPrice" | "quantityAvailable", value: number) => {
+    setMarketEdits((prev) => {
+      const current = prev[productId] || { currentPrice: 0, quantityAvailable: 0 };
+      return {
+        ...prev,
+        [productId]: {
+          ...current,
+          [key]: value,
+        },
+      };
+    });
+  };
+
+  const updateMarket = async (product: any) => {
+    const input = marketEdits[product.id] || {
+      currentPrice: product.currentPrice ?? product.price,
+      quantityAvailable: product.quantityAvailable ?? product.quantity,
+    };
+    try {
+      await updateProductMarket.mutateAsync({
+        id: product.id,
+        farmerId: user!.id,
+        currentPrice: input.currentPrice,
+        quantityAvailable: input.quantityAvailable,
+      });
+      toast({ title: "Market updated", description: `${product.name} is now live with latest price/stock.` });
+    } catch (error: any) {
+      toast({
+        title: "Update failed",
+        description: error?.message || "Could not update product market details.",
+        variant: "destructive",
+      });
+    }
+  };
+
+  const removeProduct = async (product: any) => {
+    try {
+      await deleteProduct.mutateAsync({ id: product.id, farmerId: user!.id });
+      toast({ title: "Product removed", description: `${product.name} has been removed from marketplace.` });
+    } catch (error: any) {
+      toast({
+        title: "Delete failed",
+        description: error?.message || "Could not remove product.",
+        variant: "destructive",
+      });
+    }
+  };
 
   const form = useForm({
     resolver: zodResolver(insertProductSchema),
@@ -126,11 +248,11 @@ function FarmerDashboard() {
           className="lg:col-span-2 space-y-6"
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.5 }}
+          transition={transitions.slow}
         >
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
-            <div>
-              <h1 className="text-3xl font-bold text-foreground">Farm Overview</h1>
+            <div className="ui-shell px-5 py-4">
+              <h1 className="hero-title text-3xl md:text-4xl">Farm Overview</h1>
               <p className="text-muted-foreground">Manage your crops and inventory.</p>
             </div>
             
@@ -215,16 +337,17 @@ function FarmerDashboard() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
               { title: "Total Listings", value: myProducts.length, icon: Package, color: "green" },
-              { title: "Total Stock", value: `${myProducts.reduce((acc, p) => acc + p.quantity, 0)} kg`, icon: Sprout, color: "amber" },
-              { title: "Estimated Value", value: `$${myProducts.reduce((acc, p) => acc + (p.price * p.quantity), 0)}`, icon: DollarSign, color: "blue" }
+              { title: "Total Stock", value: `${myProducts.reduce((acc, p) => acc + (p.quantityAvailable ?? p.quantity), 0)} kg`, icon: Sprout, color: "amber" },
+              { title: "Estimated Value", value: `$${myProducts.reduce((acc, p) => acc + ((p.currentPrice ?? p.price) * (p.quantityAvailable ?? p.quantity)), 0)}`, icon: DollarSign, color: "blue" }
             ].map((stat, i) => (
               <motion.div
                 key={stat.title}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: i * 0.1 }}
+                transition={{ ...transitions.base, delay: i * motionTiming.stagger.wide }}
+                whileHover={{ y: -4, scale: 1.01 }}
               >
-                <Card className={`bg-gradient-to-br from-${stat.color}-50 to-white border-${stat.color}-100 hover:shadow-md transition-shadow`}>
+                <Card className={`bg-gradient-to-br from-${stat.color}-50 to-white border-${stat.color}-100 transition-shadow fx-card hover-lift`}>
                   <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                     <CardTitle className="text-sm font-medium text-muted-foreground">{stat.title}</CardTitle>
                     <stat.icon className={`h-4 w-4 text-${stat.color}-600`} />
@@ -242,10 +365,10 @@ function FarmerDashboard() {
           className="space-y-6"
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.5 }}
+          transition={transitions.slow}
         >
-          <WeatherWidget />
-          <CropSuggestionPanel />
+          <WeatherWidget weather={weatherQuery.data} isLoading={weatherQuery.isLoading} />
+          <CropSuggestionPanel coords={weatherQuery.coords} weather={weatherQuery.data} />
         </motion.div>
       </div>
 
@@ -264,9 +387,9 @@ function FarmerDashboard() {
               key={product.id}
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: i * 0.1 }}
+              transition={{ ...transitions.base, delay: i * motionTiming.stagger.wide }}
             >
-              <Card className="overflow-hidden hover:shadow-lg transition-all duration-300 border-border/60">
+              <Card className="overflow-hidden transition-all duration-300 border-border/60 fx-card hover-lift">
                 <div className="aspect-[4/3] overflow-hidden relative">
                   <img 
                     src={product.image} 
@@ -274,7 +397,7 @@ function FarmerDashboard() {
                     className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
                   />
                   <div className="absolute top-2 right-2 bg-white/90 backdrop-blur px-2 py-1 rounded-md text-xs font-bold shadow-sm">
-                    ${product.price}/kg
+                    ${product.currentPrice ?? product.price}/kg
                   </div>
                 </div>
                 <CardHeader className="pb-2">
@@ -283,8 +406,41 @@ function FarmerDashboard() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-sm text-muted-foreground line-clamp-2">{product.description}</p>
-                  <div className="mt-4 flex items-center justify-between text-sm">
-                    <span className="font-semibold text-primary">{product.quantity} kg in stock</span>
+                  <div className="mt-4 grid grid-cols-2 gap-2">
+                    <Input
+                      type="number"
+                      min={1}
+                      value={(marketEdits[product.id]?.currentPrice ?? product.currentPrice ?? product.price) as number}
+                      onChange={(e) => handleMarketField(product.id, "currentPrice", Number(e.target.value))}
+                      placeholder="Price"
+                    />
+                    <Input
+                      type="number"
+                      min={0}
+                      value={(marketEdits[product.id]?.quantityAvailable ?? product.quantityAvailable ?? product.quantity) as number}
+                      onChange={(e) => handleMarketField(product.id, "quantityAvailable", Number(e.target.value))}
+                      placeholder="Stock"
+                    />
+                  </div>
+                  <div className="mt-3 flex items-center justify-between text-sm gap-2">
+                    <span className="font-semibold text-primary">
+                      {product.quantityAvailable ?? product.quantity} kg in stock
+                    </span>
+                    <Button
+                      size="sm"
+                      onClick={() => updateMarket(product)}
+                      disabled={updateProductMarket.isPending || deleteProduct.isPending}
+                    >
+                      {updateProductMarket.isPending ? "Saving..." : "Update"}
+                    </Button>
+                    <Button
+                      size="sm"
+                      variant="destructive"
+                      onClick={() => removeProduct(product)}
+                      disabled={updateProductMarket.isPending || deleteProduct.isPending}
+                    >
+                      {deleteProduct.isPending ? "Removing..." : "Remove"}
+                    </Button>
                   </div>
                 </CardContent>
               </Card>
@@ -313,8 +469,8 @@ function ConsumerDashboard() {
 
   return (
     <div className="space-y-8 animate-fade-in">
-      <div>
-        <h1 className="text-3xl font-bold text-foreground">Welcome back, {user?.username}</h1>
+      <div className="ui-shell px-5 py-4">
+        <h1 className="hero-title text-3xl md:text-4xl">Welcome back, {user?.username}</h1>
         <p className="text-muted-foreground">Track your orders and find fresh produce.</p>
       </div>
 

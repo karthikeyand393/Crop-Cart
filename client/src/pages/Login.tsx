@@ -52,16 +52,16 @@ export default function Login() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-secondary/30 p-4">
+    <div className="min-h-screen flex flex-col items-center justify-center p-4">
       <div className="mb-8 flex flex-col items-center animate-fade-in">
-        <div className="bg-primary p-3 rounded-2xl shadow-lg mb-4">
+        <div className="bg-primary p-3 rounded-2xl shadow-lg mb-4 ring-8 ring-emerald-100/70">
           <Sprout className="h-10 w-10 text-white" />
         </div>
-        <h1 className="text-4xl font-bold text-primary tracking-tight">AgriConnect</h1>
+        <h1 className="hero-title">AgriConnect</h1>
         <p className="text-muted-foreground mt-2">Empowering Farmers, Connecting Consumers</p>
       </div>
 
-      <Card className="w-full max-w-md shadow-xl border-border/50 animate-fade-in delay-100">
+      <Card className="w-full max-w-md shadow-xl border-border/50 animate-fade-in delay-100 bg-white/92 backdrop-blur-sm">
         <Tabs defaultValue="login" className="w-full">
           <CardHeader>
             <TabsList className="grid w-full grid-cols-2">
