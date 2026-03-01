@@ -381,23 +381,33 @@ async function generateAiTreatmentFallback(diseaseName: string): Promise<string 
   return null;
 }
 
-function resolvePlantIdApiKey(): string | null {
-  const candidates = [process.env.KINDWISE_API_KEY, process.env.PLANT_ID_API_KEY]
-    .map((value) => value?.trim())
-    .filter((value): value is string => typeof value === "string" && value.length > 0);
+function resolveDiseaseApiKeys(): string[] {
+  const fromCsv = (process.env.KINDWISE_API_KEYS ?? "")
+    .split(",")
+    .map((value) => value.trim())
+    .filter((value) => value.length > 0);
 
-  for (const candidate of candidates) {
-    if (!INVALID_API_KEY_VALUES.has(candidate.toLowerCase())) {
-      return candidate;
-    }
-  }
-  return null;
+  const candidates = [
+    process.env.KINDWISE_API_KEY,
+    process.env.KINDWISE_API_KEY_BACKUP,
+    ...fromCsv,
+    process.env.PLANT_ID_API_KEY,
+  ]
+    .map((value) => value?.trim())
+    .filter((value): value is string => typeof value === "string" && value.length > 0)
+    .filter((value) => !INVALID_API_KEY_VALUES.has(value.toLowerCase()));
+
+  return [...new Set(candidates)];
 }
 
 function resolveDiseaseApiUrl(): string {
   const explicitUrl = process.env.DISEASE_API_URL?.trim();
   if (explicitUrl) return explicitUrl;
-  if (process.env.KINDWISE_API_KEY?.trim()) {
+  if (
+    process.env.KINDWISE_API_KEY?.trim() ||
+    process.env.KINDWISE_API_KEY_BACKUP?.trim() ||
+    process.env.KINDWISE_API_KEYS?.trim()
+  ) {
     return "https://crop.kindwise.com/api/v1/identification";
   }
   return "https://plant.id/api/v3/identification";
@@ -1098,10 +1108,11 @@ export async function registerRoutes(
   app.post(api.disease.detect.path, async (req, res) => {
     try {
       const { image } = api.disease.detect.input.parse(req.body);
-      const apiKey = resolvePlantIdApiKey();
-      if (!apiKey) {
+      const apiKeys = resolveDiseaseApiKeys();
+      if (apiKeys.length === 0) {
         return res.status(500).json({
-          message: "Disease API key is missing or invalid. Set KINDWISE_API_KEY (or PLANT_ID_API_KEY) in your environment.",
+          message:
+            "Disease API key is missing or invalid. Set KINDWISE_API_KEY, KINDWISE_API_KEY_BACKUP, KINDWISE_API_KEYS, or PLANT_ID_API_KEY in your environment.",
         });
       }
 
@@ -1111,19 +1122,32 @@ export async function registerRoutes(
       }
 
       const diseaseApiUrl = resolveDiseaseApiUrl();
-      const apiResponse = await fetch(diseaseApiUrl, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Api-Key": apiKey,
-        },
-        body: JSON.stringify(buildDiseaseRequestBody(encodedImage, diseaseApiUrl)),
-      });
+      const requestBody = JSON.stringify(buildDiseaseRequestBody(encodedImage, diseaseApiUrl));
+      let apiResponse: Response | null = null;
+      let lastErrorText = "";
 
-      if (!apiResponse.ok) {
-        const errorText = await apiResponse.text();
+      for (const apiKey of apiKeys) {
+        apiResponse = await fetch(diseaseApiUrl, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Api-Key": apiKey,
+          },
+          body: requestBody,
+        });
+
+        if (apiResponse.ok) break;
+
+        lastErrorText = await apiResponse.text();
+        // Retry next key when quota/auth/rate-limit issues occur on the current key.
+        if (![401, 402, 403, 429].includes(apiResponse.status)) {
+          break;
+        }
+      }
+
+      if (!apiResponse || !apiResponse.ok) {
         return res.status(502).json({
-          message: `Disease API request failed (${apiResponse.status}): ${errorText.slice(0, 300)}`,
+          message: `Disease API request failed (${apiResponse?.status ?? "no-response"}): ${lastErrorText.slice(0, 300)}`,
         });
       }
 
